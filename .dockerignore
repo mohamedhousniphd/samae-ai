@@ -21,8 +21,9 @@ dist
 .env*
 !.env.example
 server-providers*.yml
-# model configuration: may hold inline keys; mounted at run time, never baked in
-openmaic.yml
+# Samae AI: openmaic.yml holds only ${GOOGLE_API_KEY} env references (no inline
+# keys) and is baked into the image; keep it in the Docker build context.
+!openmaic.yml
 
 # misc
 assets
