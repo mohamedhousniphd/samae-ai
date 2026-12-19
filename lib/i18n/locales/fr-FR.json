@@ -24,9 +24,9 @@
     "materialsDone": "Terminé",
     "allSettings": "Tous les paramètres",
     "examplesLabel": "Exemples de sujets",
-    "examplePython": "Apprendre Python de zéro",
-    "exampleFourier": "Comprendre la transformée de Fourier par des exemples",
-    "slogan": "L’apprentissage génératif en classe interactive multi-agents",
+    "examplePython": "Expliquer le théorème de Pythagore en 3e collège",
+    "exampleFourier": "Réviser les nombres décimaux en 6e AEP",
+    "slogan": "La classe interactive multi-agents du Groupe Scolaire Samae",
     "greetingWithName": "Bonjour, {{name}}"
   },
   "toolbar": {
@@ -1155,7 +1155,7 @@
     "courseMaterialFormats": "Formats pris en charge : {{formats}}",
     "formatListSeparator": ", ",
     "generateFailed": "Échec de la génération de la classe, veuillez réessayer",
-    "requirementPlaceholder": "Dites-moi ce que vous voulez apprendre, par exemple :\n« Apprends-moi Python en partant de zéro en 30 minutes »\n« Explique la transformation de Fourier au tableau »\n« Comment jouer au jeu de société Avalon »",
+    "requirementPlaceholder": "Dites-moi ce que vous voulez apprendre, par exemple :\n« Explique le théorème de Pythagore pour la 3e année collège »\n« Crée un cours d'arabe en 6e primaire sur la phrase verbale »\n« Prépare une révision de limites et continuité pour le 2e Bac PC »",
     "requirementRequired": "Veuillez saisir vos attentes pour le cours",
     "fileTooLarge": "Fichier trop volumineux. Compressez-le ou scindez-le, puis réessayez.",
     "courseMaterialCountLimit": "Vous pouvez envoyer jusqu’à 5 supports de cours",

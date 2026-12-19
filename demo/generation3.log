@@ -1,0 +1,76 @@
+Access cookie acquired
+[primaire-6aep-anglais-daily-routine] 7s running generating_outlines 15% 0/? Generating scene outlines
+[maternelle-gs-nombres-formes] 7s running generating_outlines 15% 0/? Generating scene outlines
+[primaire-6aep-anglais-daily-routine] 14s running generating_scenes 30% 0/10 Generated 0/10 scenes
+[maternelle-gs-nombres-formes] 14s running generating_scenes 30% 0/9 Generated 0/9 scenes
+[maternelle-gs-nombres-formes] 36s running generating_scenes 36% 1/9 Generated 1/9 scenes
+[primaire-6aep-anglais-daily-routine] 44s running generating_scenes 36% 1/10 Generated 1/10 scenes
+[maternelle-gs-nombres-formes] 51s running generating_scenes 43% 2/9 Generated 2/9 scenes
+[primaire-6aep-anglais-daily-routine] 58s running generating_scenes 42% 2/10 Generated 2/10 scenes
+[maternelle-gs-nombres-formes] 66s running generating_scenes 50% 3/9 Generated 3/9 scenes
+[primaire-6aep-anglais-daily-routine] 73s running generating_scenes 48% 3/10 Generated 3/10 scenes
+[primaire-6aep-anglais-daily-routine] 80s running generating_scenes 54% 4/10 Generated 4/10 scenes
+[maternelle-gs-nombres-formes] 80s running generating_scenes 56% 4/9 Generated 4/9 scenes
+[maternelle-gs-nombres-formes] 88s running generating_scenes 63% 5/9 Generated 5/9 scenes
+[primaire-6aep-anglais-daily-routine] 95s running generating_scenes 60% 5/10 Generated 5/10 scenes
+[primaire-6aep-anglais-daily-routine] 102s running generating_scenes 66% 6/10 Generated 6/10 scenes
+[maternelle-gs-nombres-formes] 102s running generating_scenes 70% 6/9 Generated 6/9 scenes
+[primaire-6aep-anglais-daily-routine] 110s running generating_scenes 72% 7/10 Generated 7/10 scenes
+[maternelle-gs-nombres-formes] 110s running generating_scenes 76% 7/9 Generated 7/9 scenes
+[primaire-6aep-anglais-daily-routine] 124s running generating_scenes 78% 8/10 Generated 8/10 scenes
+[maternelle-gs-nombres-formes] 124s running generating_scenes 83% 8/9 Generated 8/9 scenes
+[primaire-6aep-anglais-daily-routine] 132s running generating_scenes 84% 9/10 Generated 9/10 scenes[maternelle-gs-nombres-formes] 132s succeeded completed 100% 9/9 Classroom generation completed
+
+DONE [maternelle-gs-nombres-formes] -> succeeded https://samae-ai-production.up.railway.app/classroom/stage-Gay81Y4P5HAD 
+[primaire-6aep-anglais-daily-routine] 139s succeeded completed 100% 10/10 Classroom generation completed
+DONE [primaire-6aep-anglais-daily-routine] -> succeeded https://samae-ai-production.up.railway.app/classroom/stage-x6M4gPYnb44I 
+{
+  "college-3ac-maths-pythagore": {
+    "status": "succeeded",
+    "classroomId": "stage-9agk6ksdHrvo",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-9agk6ksdHrvo",
+    "scenesCount": 11,
+    "warning": null,
+    "elapsed": 176
+  },
+  "primaire-6aep-maths-decimaux": {
+    "status": "succeeded",
+    "classroomId": "stage-5Qe4Qlp-k6PJ",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-5Qe4Qlp-k6PJ",
+    "scenesCount": 10,
+    "warning": null,
+    "elapsed": 176
+  },
+  "primaire-6aep-arabe-joumila-fiiliya": {
+    "status": "succeeded",
+    "classroomId": "stage-gJVG45gD3kRi",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-gJVG45gD3kRi",
+    "scenesCount": 9,
+    "warning": null,
+    "elapsed": 191
+  },
+  "lycee-2bac-pc-maths-limites-continuite": {
+    "status": "succeeded",
+    "classroomId": "stage-InyUd14jUM85",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-InyUd14jUM85",
+    "scenesCount": 12,
+    "warning": null,
+    "elapsed": 272
+  },
+  "primaire-6aep-anglais-daily-routine": {
+    "status": "succeeded",
+    "classroomId": "stage-x6M4gPYnb44I",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-x6M4gPYnb44I",
+    "scenesCount": 10,
+    "warning": null,
+    "elapsed": 139
+  },
+  "maternelle-gs-nombres-formes": {
+    "status": "succeeded",
+    "classroomId": "stage-Gay81Y4P5HAD",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-Gay81Y4P5HAD",
+    "scenesCount": 9,
+    "warning": null,
+    "elapsed": 132
+  }
+}

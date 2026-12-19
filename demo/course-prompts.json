@@ -1,0 +1,38 @@
+[
+  {
+    "id": "maternelle-gs-nombres-formes",
+    "label": "Maternelle GS — Nombres 1–10 et formes",
+    "language": "fr",
+    "requirement": "Crée un cours interactif court en français pour la Grande Section de maternelle (élèves de 5-6 ans, Maroc) : « Les nombres de 1 à 10 et les formes géométriques ». C'est une révision de fin du premier semestre : compter et reconnaître les nombres de 1 à 10, nommer le cercle, le carré, le triangle et le rectangle, et associer chaque forme à un objet du quotidien. Fais 8 diapositives très simples avec peu de texte, des exemples visuels concrets, des images générées adaptées aux enfants (objets, animaux, formes colorées), une narration orale douce et lente adaptée à 5-6 ans, et 1 quiz très facile à la fin. Utilise des exemples marocains et des prénoms marocains."
+  },
+  {
+    "id": "primaire-6aep-maths-decimaux",
+    "label": "Primaire 6e AEP — Nombres décimaux",
+    "language": "fr",
+    "requirement": "Crée un cours interactif en français pour la 6e année du primaire (6e AEP, Maroc) : « Les nombres décimaux : opérations et problèmes », révision de fin du premier semestre. Couvre la lecture et l'écriture des nombres décimaux, comparer et ranger, additionner et soustraire, multiplier et diviser par 10, 100 et 1000, puis deux problèmes concrets avec des prix en dirhams (MAD). Fais 9 diapositives, 1 quiz de 3 questions, une narration audio claire et 2 images générées utiles (droite numérique, marché marocain). Niveau 6e AEP, programme marocain."
+  },
+  {
+    "id": "college-3ac-maths-pythagore",
+    "label": "Collège 3AC — Théorème de Pythagore",
+    "language": "fr",
+    "requirement": "Crée un cours interactif en français pour la 3e année du collège (3AC, Maroc) : « Le théorème de Pythagore », révision de fin du premier semestre. Inclus le vocabulaire de l'hypoténuse, l'énoncé du théorème, la configuration du triangle rectangle, le calcul d'une longueur, la réciproque, un exemple concret marocain (terrain, toit, échelle) et le piège classique de l'hypoténuse. Fais 9 diapositives, 1 quiz de 3 questions, une narration audio et 2 à 3 images ou schémas générés. Niveau 3AC, programme marocain."
+  },
+  {
+    "id": "lycee-2bac-pc-maths-limites-continuite",
+    "label": "Lycée 2e Bac PC — Limites et continuité",
+    "language": "fr",
+    "requirement": "Crée un cours interactif en français pour la 2e année du Baccalauréat Sciences Physiques (2e Bac PC, Maroc) : « Limites et continuité », révision de fin du premier semestre. Couvre la limite en un point, la limite à l'infini, les opérations sur les limites, la continuité en un point, le théorème des valeurs intermédiaires, les asymptotes et un exemple type examen national. Fais 10 diapositives, 1 quiz de 3 questions de niveau Bac, une narration audio et 2 images générées (graphique d'une fonction, résumé visuel). Adapte au programme marocain de 2e Bac PC."
+  },
+  {
+    "id": "primaire-6aep-arabe-joumila-fiiliya",
+    "label": "Primaire 6e AEP — Arabe : الجملة الفعلية",
+    "language": "ar",
+    "requirement": "أنشئ درساً تفاعلياً قصيراً باللغة العربية لمستوى السنة السادسة من التعليم الابتدائي بالمغرب (تلاميذ 11-12 سنة) حول: «الجملة الفعلية: الفعل والفاعل والمفعول به»، وذلك في إطار مراجعة نهاية الدورة الأولى. استعمل أمثلة من الحياة المدرسية المغربية وأسماء مغربية، مع 8 شرائح بسيطة، ونطق صوتي واضح، وصورة أو صورتين تعليميتين، واختبار قصير من 3 أسئلة. اجعل الشرح مناسباً للمقرر المغربي ومستوى السنة السادسة ابتدائي."
+  },
+  {
+    "id": "primaire-6aep-anglais-daily-routine",
+    "label": "Primaire 6e AEP — English : My Daily Routine",
+    "language": "en",
+    "requirement": "Create a short interactive English lesson for 6th grade primary school students in Morocco (6e AEP, beginner level, age 11-12): 'My Daily Routine & Telling the Time', an end-of-semester-1 review. Include daily routine verbs (wake up, brush my teeth, go to school, do homework, go to bed), telling the time (o'clock, half past, quarter past, quarter to), a short daily routine text about a Moroccan student, 8 simple slides, clear and slow audio narration in English for young learners, 2 helpful generated images, and 1 easy quiz with 3 questions. Use Moroccan names and contexts (school in Bouskoura or Casablanca, family, dirhams)."
+  }
+]

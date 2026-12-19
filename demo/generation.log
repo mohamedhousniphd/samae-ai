@@ -1,0 +1,50 @@
+Access cookie acquired
+DONE [maternelle-gs-nombres-formes] -> error  start 429: {'success': False, 'errorCode': 'ACTIVE_RUN_LIMIT', 'error': 'At most 2 course generations may be in progress at once (paused ones and ones waiting for their outline to be confirmed do not count); wait for one to finish or pause, or delete its course, and try again.'}
+DONE [lycee-2bac-pc-maths-limites-continuite] -> error  start 429: {'success': False, 'errorCode': 'ACTIVE_RUN_LIMIT', 'error': 'At most 2 course generations may be in progress at once (paused ones and ones waiting for their outline to be confirmed do not count); wait for one to finish or pause, or delete its course, and try again.'}
+DONE [primaire-6aep-arabe-joumila-fiiliya] -> error  start 429: {'success': False, 'errorCode': 'ACTIVE_RUN_LIMIT', 'error': 'At most 2 course generations may be in progress at once (paused ones and ones waiting for their outline to be confirmed do not count); wait for one to finish or pause, or delete its course, and try again.'}
+DONE [primaire-6aep-anglais-daily-routine] -> error  start 429: {'success': False, 'errorCode': 'ACTIVE_RUN_LIMIT', 'error': 'At most 2 course generations may be in progress at once (paused ones and ones waiting for their outline to be confirmed do not count); wait for one to finish or pause, or delete its course, and try again.'}
+[college-3ac-maths-pythagore] 7s running generating_outlines 15% 0/? Generating scene outlines
+[primaire-6aep-maths-decimaux] 7s running generating_outlines 15% 0/? Generating scene outlines
+[college-3ac-maths-pythagore] 14s running generating_scenes 30% 0/11 Generated 0/11 scenes
+[primaire-6aep-maths-decimaux] 14s running generating_scenes 30% 0/10 Generated 0/10 scenes
+[primaire-6aep-maths-decimaux] 43s running generating_scenes 36% 1/10 Generated 1/10 scenes
+[college-3ac-maths-pythagore] 44s running generating_scenes 35% 1/11 Generated 1/11 scenes
+[college-3ac-maths-pythagore] 65s running generating_scenes 40% 2/11 Generated 2/11 scenes
+[primaire-6aep-maths-decimaux] 73s running generating_scenes 42% 2/10 Generated 2/10 scenes
+[college-3ac-maths-pythagore] 80s running generating_scenes 46% 3/11 Generated 3/11 scenes
+[primaire-6aep-maths-decimaux] 87s running generating_scenes 48% 3/10 Generated 3/10 scenes
+[college-3ac-maths-pythagore] 87s running generating_scenes 51% 4/11 Generated 4/11 scenes
+[primaire-6aep-maths-decimaux] 102s running generating_scenes 54% 4/10 Generated 4/10 scenes
+[college-3ac-maths-pythagore] 102s running generating_scenes 57% 5/11 Generated 5/11 scenes
+[primaire-6aep-maths-decimaux] 109s running generating_scenes 60% 5/10 Generated 5/10 scenes
+[college-3ac-maths-pythagore] 117s running generating_scenes 62% 6/11 Generated 6/11 scenes
+[primaire-6aep-maths-decimaux] 131s running generating_scenes 66% 6/10 Generated 6/10 scenes[college-3ac-maths-pythagore] 132s running generating_scenes 68% 7/11 Generated 7/11 scenes
+
+[primaire-6aep-maths-decimaux] 139s running generating_scenes 72% 7/10 Generated 7/10 scenes
+[college-3ac-maths-pythagore] 146s running generating_scenes 73% 8/11 Generated 8/11 scenes
+[college-3ac-maths-pythagore] 154s running generating_scenes 79% 9/11 Generated 9/11 scenes
+[primaire-6aep-maths-decimaux] 154s running generating_scenes 78% 8/10 Generated 8/10 scenes
+[college-3ac-maths-pythagore] 161s running generating_scenes 84% 10/11 Generated 10/11 scenes[primaire-6aep-maths-decimaux] 161s running generating_scenes 84% 9/10 Generated 9/10 scenes
+
+[primaire-6aep-maths-decimaux] 176s succeeded completed 100% 10/10 Classroom generation completed
+DONE [primaire-6aep-maths-decimaux] -> succeeded https://samae-ai-production.up.railway.app/classroom/stage-5Qe4Qlp-k6PJ 
+[college-3ac-maths-pythagore] 176s succeeded completed 100% 11/11 Classroom generation completed
+DONE [college-3ac-maths-pythagore] -> succeeded https://samae-ai-production.up.railway.app/classroom/stage-9agk6ksdHrvo 
+{
+  "college-3ac-maths-pythagore": {
+    "status": "succeeded",
+    "classroomId": "stage-9agk6ksdHrvo",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-9agk6ksdHrvo",
+    "scenesCount": 11,
+    "warning": null,
+    "elapsed": 176
+  },
+  "primaire-6aep-maths-decimaux": {
+    "status": "succeeded",
+    "classroomId": "stage-5Qe4Qlp-k6PJ",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-5Qe4Qlp-k6PJ",
+    "scenesCount": 10,
+    "warning": null,
+    "elapsed": 176
+  }
+}

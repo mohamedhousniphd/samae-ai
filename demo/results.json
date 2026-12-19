@@ -1,0 +1,72 @@
+{
+  "college-3ac-maths-pythagore": {
+    "label": "Collège 3AC — Théorème de Pythagore",
+    "language": "fr",
+    "status": "succeeded",
+    "classroomId": "stage-9agk6ksdHrvo",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-9agk6ksdHrvo",
+    "scenesCount": 11,
+    "warning": null,
+    "elapsed": 176
+  },
+  "primaire-6aep-maths-decimaux": {
+    "label": "Primaire 6e AEP — Nombres décimaux",
+    "language": "fr",
+    "status": "succeeded",
+    "classroomId": "stage-5Qe4Qlp-k6PJ",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-5Qe4Qlp-k6PJ",
+    "scenesCount": 10,
+    "warning": null,
+    "elapsed": 176
+  },
+  "primaire-6aep-arabe-joumila-fiiliya": {
+    "label": "Primaire 6e AEP — Arabe : الجملة الفعلية",
+    "language": "ar",
+    "status": "succeeded",
+    "classroomId": "stage-gJVG45gD3kRi",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-gJVG45gD3kRi",
+    "scenesCount": 9,
+    "warning": null,
+    "elapsed": 191
+  },
+  "lycee-2bac-pc-maths-limites-continuite": {
+    "label": "Lycée 2e Bac PC — Limites et continuité",
+    "language": "fr",
+    "status": "succeeded",
+    "classroomId": "stage-InyUd14jUM85",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-InyUd14jUM85",
+    "scenesCount": 12,
+    "warning": null,
+    "elapsed": 272
+  },
+  "primaire-6aep-anglais-daily-routine": {
+    "label": "Primaire 6e AEP — English : My Daily Routine",
+    "language": "en",
+    "status": "succeeded",
+    "classroomId": "stage-x6M4gPYnb44I",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-x6M4gPYnb44I",
+    "scenesCount": 10,
+    "warning": null,
+    "elapsed": 139
+  },
+  "maternelle-gs-nombres-formes": {
+    "label": "Maternelle GS — Nombres 1–10 et formes",
+    "language": "fr",
+    "status": "succeeded",
+    "classroomId": "stage-Gay81Y4P5HAD",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-Gay81Y4P5HAD",
+    "scenesCount": 9,
+    "warning": null,
+    "elapsed": 132
+  },
+  "live-test-svt-photosynthese": {
+    "label": "Bonus — SVT 2AC : La photosynthèse (test demande public)",
+    "language": "fr",
+    "status": "succeeded",
+    "classroomId": "stage-kSvcqS8CyBLq",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-kSvcqS8CyBLq",
+    "scenesCount": 9,
+    "warning": null,
+    "elapsed": 148
+  }
+}

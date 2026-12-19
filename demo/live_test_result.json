@@ -1,0 +1,14 @@
+{
+  "live-test-svt-photosynthese": {
+    "label": "TEST PUBLIC — SVT 2AC Photosynthèse",
+    "language": "fr",
+    "jobId": "run-qDZ-XyUpUDh3gwxO",
+    "status": "succeeded",
+    "base": "https://samae-ai-production.up.railway.app",
+    "classroomId": "stage-kSvcqS8CyBLq",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-kSvcqS8CyBLq",
+    "scenesCount": 9,
+    "warning": null,
+    "elapsed": 148
+  }
+}

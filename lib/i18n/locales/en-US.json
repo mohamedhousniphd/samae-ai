@@ -24,9 +24,9 @@
     "materialsDone": "Done",
     "allSettings": "All settings",
     "examplesLabel": "Try an example",
-    "examplePython": "Learn Python from scratch",
-    "exampleFourier": "Explain the Fourier transform with intuitive examples",
-    "slogan": "Generative Learning in Multi-Agent Interactive Classroom",
+    "examplePython": "Explain the Pythagorean theorem for 3rd year middle school",
+    "exampleFourier": "Revise decimals for 6th grade primary",
+    "slogan": "The multi-agent interactive classroom by Groupe Scolaire Samae",
     "greetingWithName": "Hi, {{name}}"
   },
   "toolbar": {
@@ -1155,7 +1155,7 @@
     "courseMaterialFormats": "Supports {{formats}}",
     "formatListSeparator": ", ",
     "generateFailed": "Failed to generate classroom, please try again",
-    "requirementPlaceholder": "Tell me anything you want to learn, e.g.\n\"Teach me Python from scratch in 30 minutes\"\n\"Explain Fourier Transform on the whiteboard\"\n\"How to play the board game Avalon\"",
+    "requirementPlaceholder": "Tell me anything you want to learn, e.g.\n\"Explain the Pythagorean theorem for 3rd year middle school\"\n\"Create an Arabic lesson for 6th grade on the verbal sentence\"\n\"Revise limits and continuity for 2nd year Bac PC\"",
     "requirementRequired": "Please enter course requirements",
     "fileTooLarge": "File too large. Compress or split the file and try again.",
     "courseMaterialCountLimit": "You can upload up to 5 course material files",

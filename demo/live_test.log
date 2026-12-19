@@ -1,0 +1,12 @@
+[live-test-svt-photosynthese] 7s running generating_outlines 15% 0/? Generating scene outlines
+[live-test-svt-photosynthese] 14s running generating_scenes 30% 0/9 Generated 0/9 scenes
+[live-test-svt-photosynthese] 43s running generating_scenes 36% 1/9 Generated 1/9 scenes
+[live-test-svt-photosynthese] 58s running generating_scenes 43% 2/9 Generated 2/9 scenes
+[live-test-svt-photosynthese] 73s running generating_scenes 50% 3/9 Generated 3/9 scenes
+[live-test-svt-photosynthese] 88s running generating_scenes 56% 4/9 Generated 4/9 scenes
+[live-test-svt-photosynthese] 102s running generating_scenes 63% 5/9 Generated 5/9 scenes
+[live-test-svt-photosynthese] 118s running generating_scenes 70% 6/9 Generated 6/9 scenes
+[live-test-svt-photosynthese] 126s running generating_scenes 76% 7/9 Generated 7/9 scenes
+[live-test-svt-photosynthese] 140s running generating_scenes 83% 8/9 Generated 8/9 scenes
+[live-test-svt-photosynthese] 148s succeeded completed 100% 9/9 Classroom generation completed
+RESULT ["live-test-svt-photosynthese", {"status": "succeeded", "classroomId": "stage-kSvcqS8CyBLq", "url": "https://samae-ai-production.up.railway.app/classroom/stage-kSvcqS8CyBLq", "scenesCount": 9, "warning": null, "elapsed": 148}]

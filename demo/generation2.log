@@ -1,0 +1,62 @@
+Access cookie acquired
+[primaire-6aep-arabe-joumila-fiiliya] 7s running generating_outlines 15% 0/? Generating scene outlines
+[lycee-2bac-pc-maths-limites-continuite] 7s running generating_outlines 15% 0/? Generating scene outlines
+[lycee-2bac-pc-maths-limites-continuite] 14s running generating_scenes 30% 0/12 Generated 0/12 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 14s running generating_scenes 30% 0/9 Generated 0/9 scenes
+[lycee-2bac-pc-maths-limites-continuite] 44s running generating_scenes 35% 1/12 Generated 1/12 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 44s running generating_scenes 36% 1/9 Generated 1/9 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 96s running generating_scenes 43% 2/9 Generated 2/9 scenes
+[lycee-2bac-pc-maths-limites-continuite] 103s running generating_scenes 40% 2/12 Generated 2/12 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 110s running generating_scenes 50% 3/9 Generated 3/9 scenes
+[lycee-2bac-pc-maths-limites-continuite] 118s running generating_scenes 45% 3/12 Generated 3/12 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 125s running generating_scenes 56% 4/9 Generated 4/9 scenes
+[lycee-2bac-pc-maths-limites-continuite] 132s running generating_scenes 50% 4/12 Generated 4/12 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 140s running generating_scenes 63% 5/9 Generated 5/9 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 147s running generating_scenes 70% 6/9 Generated 6/9 scenes
+[lycee-2bac-pc-maths-limites-continuite] 147s running generating_scenes 55% 5/12 Generated 5/12 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 177s running generating_scenes 76% 7/9 Generated 7/9 scenes
+[lycee-2bac-pc-maths-limites-continuite] 184s running generating_scenes 60% 6/12 Generated 6/12 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 184s running generating_scenes 83% 8/9 Generated 8/9 scenes
+[primaire-6aep-arabe-joumila-fiiliya] 191s succeeded completed 100% 9/9 Classroom generation completed
+DONE [primaire-6aep-arabe-joumila-fiiliya] -> succeeded https://samae-ai-production.up.railway.app/classroom/stage-gJVG45gD3kRi 
+[lycee-2bac-pc-maths-limites-continuite] 198s running generating_scenes 65% 7/12 Generated 7/12 scenes
+[lycee-2bac-pc-maths-limites-continuite] 213s running generating_scenes 70% 8/12 Generated 8/12 scenes
+[lycee-2bac-pc-maths-limites-continuite] 228s running generating_scenes 75% 9/12 Generated 9/12 scenes
+[lycee-2bac-pc-maths-limites-continuite] 250s running generating_scenes 80% 10/12 Generated 10/12 scenes
+[lycee-2bac-pc-maths-limites-continuite] 257s running generating_scenes 85% 11/12 Generated 11/12 scenes
+[lycee-2bac-pc-maths-limites-continuite] 272s succeeded completed 100% 12/12 Classroom generation completed
+DONE [lycee-2bac-pc-maths-limites-continuite] -> succeeded https://samae-ai-production.up.railway.app/classroom/stage-InyUd14jUM85 
+{
+  "college-3ac-maths-pythagore": {
+    "status": "succeeded",
+    "classroomId": "stage-9agk6ksdHrvo",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-9agk6ksdHrvo",
+    "scenesCount": 11,
+    "warning": null,
+    "elapsed": 176
+  },
+  "primaire-6aep-maths-decimaux": {
+    "status": "succeeded",
+    "classroomId": "stage-5Qe4Qlp-k6PJ",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-5Qe4Qlp-k6PJ",
+    "scenesCount": 10,
+    "warning": null,
+    "elapsed": 176
+  },
+  "primaire-6aep-arabe-joumila-fiiliya": {
+    "status": "succeeded",
+    "classroomId": "stage-gJVG45gD3kRi",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-gJVG45gD3kRi",
+    "scenesCount": 9,
+    "warning": null,
+    "elapsed": 191
+  },
+  "lycee-2bac-pc-maths-limites-continuite": {
+    "status": "succeeded",
+    "classroomId": "stage-InyUd14jUM85",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-InyUd14jUM85",
+    "scenesCount": 12,
+    "warning": null,
+    "elapsed": 272
+  }
+}
