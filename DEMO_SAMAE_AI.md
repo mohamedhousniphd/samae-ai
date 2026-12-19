@@ -74,6 +74,6 @@ Pendant la génération, expliquer : le contexte marocain est injecté automatiq
 - Code : https://github.com/mohamedhousniphd/samae-ai (branche `main`, fork d'OpenMAIC v1.7.0, licence MIT).
 - Railway : projet **Samae AI** (service `samae-ai` + PostgreSQL).
 - Clé Google : stockée uniquement en variable secrète Railway `GOOGLE_API_KEY` — à faire tourner après la démo (elle a été partagée dans le chat).
-- Fichiers d'accompagnement : `demo/course-prompts.json`, `demo/generate_demo_courses.py`, `demo/results.json` (liens et statistiques des 7 cours), `demo/live_test.log` (mesure du test public : 2 min 28 s).
+- Fichiers d'accompagnement : `demo/course-prompts.json`, `demo/generate_demo_courses.py`, `demo/results.json` (liens et statistiques des 8 cours), `demo/live_test.log` (mesure du test API public : 2 min 28 s), `demo/open-samae-chrome.command` (rouvre la fenêtre Chrome de démo).
 - Persistance : cours + médias (images/audio) en PostgreSQL Railway (volume `samae-ai-volume` monté sur `/app/data` pour l'usage et les secrets). Un redéploiement ne perd pas les cours.
-- Le cours bonus « La photosynthèse (2AC) » (`stage-kSvcqS8CyBLq`) sert de secours si le public demande ce sujet.
+- Les deux cours bonus (« La photosynthèse (2AC) » `stage-kSvcqS8CyBLq` et « Le passé composé (6e AEP) » `stage-5Aet6Lh6cIJb`) servent de secours si le public demande ces sujets ; ils prouvent aussi que le parcours complet accueil → classe fonctionne.
