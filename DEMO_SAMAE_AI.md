@@ -9,12 +9,14 @@
 
 ## Checklist avant de monter sur scène (09h45)
 
-- [ ] Chrome ouvert sur https://samae-ai-production.up.railway.app — code `SAMAE2026` saisi.
-- [ ] Micro autorisé dans Chrome (icône cadenas → Autoriser le microphone).
-- [ ] Les 6 cours de démo sont visibles dans la bibliothèque (section « Mes cours »).
+- [x] **Fenêtre Chrome de démo déjà ouverte et connectée** : profil dédié `~/.config/samae-ai-chrome-demo`, code d'accès `SAMAE2026` déjà enregistré, micro autorisé, langue française par défaut.
+  - Si la fenêtre a été fermée : exécuter `~/samae-ai/demo/open-samae-chrome.command` (ou rouvrir https://samae-ai-production.up.railway.app avec le code `SAMAE2026`).
+- [x] Les cours de démo sont visibles dans la bibliothèque (« Récents » en bas de l'accueil).
 - [ ] Volume système à 70 %, sortie son vérifiée (lancer 5 s de narration sur un cours).
 - [ ] Deuxième onglet ouvert sur le cours « 3AC — Théorème de Pythagore » (secours si le réseau ralentit).
 - [ ] Téléphone en partage de connexion prêt (secours réseau).
+
+> Le bouton micro de la barre d'outils utilise la reconnaissance vocale native de Chrome (aucune clé supplémentaire) : parler en français, arabe ou anglais. La narration des cours est générée par Gemini 3.8 Flash-Lite TTS (voix Kore).
 
 ## Déroulé des 30 minutes
 
@@ -43,7 +45,11 @@ Tous les cours sont sur `https://samae-ai-production.up.railway.app/classroom/<i
 
 Chaque cours : 9–12 scènes, 36–53 actions de narration audio, 2–8 images générées, 1 quiz de 3 questions, 3–4 agents IA aux prénoms marocains (Professeur Youssef, Salma, Hamza, Aya, Mme Khadija, Malak…). Durée de génération mesurée : **2 min 12 s à 4 min 32 s** par cours (2 cours en parallèle).
 
-**Cours bonus (test de demande public) :** SVT 2AC — La photosynthèse, 9 scènes, 2 images, 36 audios, quiz de 3 questions, généré en **2 min 28 s** — https://samae-ai-production.up.railway.app/classroom/stage-kSvcqS8CyBLq. Gardé dans la bibliothèque comme secours si le public demande la photosynthèse.
+**Cours bonus (déjà dans la bibliothèque, pratique comme secours) :**
+- **SVT 2AC — La photosynthèse** (test API, 2 min 28 s) : 9 scènes, 2 images, 36 audios, quiz de 3 questions — https://samae-ai-production.up.railway.app/classroom/stage-kSvcqS8CyBLq
+- **Français 6e AEP — Le passé composé** (test du vrai parcours accueil : saisie du prompt + « Entrer en classe » ; la classe s'ouvre à ~50 s avec les premières scènes, puis finit de se générer en arrière-plan, terminée en ~1 min 45 s) : 9 scènes dont 1 quiz, 2 images, 38 audios — https://samae-ai-production.up.railway.app/classroom/stage-5Aet6Lh6cIJb
+
+**À dire pendant la demande du public :** la classe s'ouvre au bout de ~50 s et se remplit scène après scène ; on peut commencer à montrer la première diapositive pendant que la suite (quiz, images, voix) se génère.
 
 ## Demandes du public — prompts prêts à copier
 
@@ -68,4 +74,6 @@ Pendant la génération, expliquer : le contexte marocain est injecté automatiq
 - Code : https://github.com/mohamedhousniphd/samae-ai (branche `main`, fork d'OpenMAIC v1.7.0, licence MIT).
 - Railway : projet **Samae AI** (service `samae-ai` + PostgreSQL).
 - Clé Google : stockée uniquement en variable secrète Railway `GOOGLE_API_KEY` — à faire tourner après la démo (elle a été partagée dans le chat).
-- Fichiers d'accompagnement : `demo/course-prompts.json`, `demo/generate_demo_courses.py`, `demo/results.json`, `demo-exports/` (ZIP de secours).
+- Fichiers d'accompagnement : `demo/course-prompts.json`, `demo/generate_demo_courses.py`, `demo/results.json` (liens et statistiques des 7 cours), `demo/live_test.log` (mesure du test public : 2 min 28 s).
+- Persistance : cours + médias (images/audio) en PostgreSQL Railway (volume `samae-ai-volume` monté sur `/app/data` pour l'usage et les secrets). Un redéploiement ne perd pas les cours.
+- Le cours bonus « La photosynthèse (2AC) » (`stage-kSvcqS8CyBLq`) sert de secours si le public demande ce sujet.

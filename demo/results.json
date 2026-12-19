@@ -68,5 +68,16 @@
     "scenesCount": 9,
     "warning": null,
     "elapsed": 148
+  },
+  "ui-live-passe-compose": {
+    "label": "Bonus UI — Français 6e AEP : Le passé composé (parcours accueil)",
+    "language": "fr",
+    "status": "succeeded",
+    "classroomId": "stage-5Aet6Lh6cIJb",
+    "url": "https://samae-ai-production.up.railway.app/classroom/stage-5Aet6Lh6cIJb",
+    "scenesCount": 9,
+    "warning": null,
+    "elapsed": null,
+    "note": "Généré via le parcours accueil (saisie + Entrer en classe); ouverture de la classe à ~50 s, génération terminée en arrière-plan en ~1 min 45 s."
   }
 }
