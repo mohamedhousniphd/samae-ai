@@ -53,6 +53,7 @@ const THEME_INIT_SCRIPT = `try{var t=localStorage.getItem('theme');if(t==='dark'
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
+  themeColor: '#00529C',
 };
 
 export const metadata: Metadata = {
@@ -64,7 +65,6 @@ export const metadata: Metadata = {
     icon: '/samae/samae-favicon.png',
     apple: '/samae/samae-favicon-256.png',
   },
-  themeColor: '#00529C',
 };
 
 export default async function RootLayout({

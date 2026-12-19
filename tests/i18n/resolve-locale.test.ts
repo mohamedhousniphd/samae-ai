@@ -28,18 +28,19 @@ describe('resolveRequestLocale', () => {
     );
   });
 
-  it('falls through an unsupported cookie to Accept-Language', () => {
-    expect(resolveRequestLocale({ cookie: 'xx', acceptLanguage: 'ko' })).toBe('ko-KR');
+  it('ignores an unsupported cookie and starts in French', () => {
+    expect(resolveRequestLocale({ cookie: 'xx', acceptLanguage: 'ko' })).toBe('fr-FR');
   });
 
-  it('takes the most preferred supported Accept-Language tag', () => {
-    expect(resolveRequestLocale({ acceptLanguage: 'en-US,en;q=0.9' })).toBe('en-US');
-    expect(resolveRequestLocale({ acceptLanguage: 'xx,de;q=0.5,fr;q=0.8' })).toBe('fr-FR');
-    expect(resolveRequestLocale({ acceptLanguage: 'en;q=0,*,ja;q=0.1' })).toBe('ja-JP');
+  it('keeps French as the first-visit default regardless of Accept-Language', () => {
+    expect(resolveRequestLocale({ acceptLanguage: 'en-US,en;q=0.9' })).toBe('fr-FR');
+    expect(resolveRequestLocale({ acceptLanguage: 'ar-MA,ar;q=0.9' })).toBe('fr-FR');
+    expect(resolveRequestLocale({ cookie: 'ar-SA', acceptLanguage: 'fr-FR' })).toBe('ar-SA');
+    expect(resolveRequestLocale({ cookie: 'en-US', acceptLanguage: 'fr-FR' })).toBe('en-US');
   });
 
   it('falls back to defaultLocale', () => {
-    expect(resolveRequestLocale({})).toBe('zh-CN');
-    expect(resolveRequestLocale({ cookie: '', acceptLanguage: 'xx, *' })).toBe('zh-CN');
+    expect(resolveRequestLocale({})).toBe('fr-FR');
+    expect(resolveRequestLocale({ cookie: '', acceptLanguage: 'xx, *' })).toBe('fr-FR');
   });
 });

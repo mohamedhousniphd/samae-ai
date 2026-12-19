@@ -45,13 +45,11 @@ export function resolveRequestLocale(input: {
   cookie?: string | null;
   acceptLanguage?: string | null;
 }): Locale {
-  return (
-    matchLocale(input.cookie) ??
-    acceptedTags(input.acceptLanguage ?? '')
-      .map((tag) => matchLocale(tag))
-      .find((locale) => locale !== undefined) ??
-    defaultLocale
-  );
+  // Samae AI: French is the default for every first visit, regardless of the
+  // browser's Accept-Language. Visitors switch to Arabic or English explicitly
+  // (the choice is stored in the locale cookie).
+  void acceptedTags;
+  return matchLocale(input.cookie) ?? defaultLocale;
 }
 
 export function localeCookie(locale: Locale): string {
