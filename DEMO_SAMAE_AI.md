@@ -63,7 +63,7 @@ Pendant la génération, expliquer : le contexte marocain est injecté automatiq
 
 ## Dépannage express
 
-- **Génération lente :** compter 2 à 4 minutes pour un cours court (2 générations simultanées maximum : la 3e demande attend poliment que l'une des deux se termine). Le repli Gemini 4 Neon peut prendre quelques secondes de plus. Continuer sur un cours déjà prêt, puis revenir à l'accueil : la génération survit à la fermeture de l'onglet.
+- **Génération lente :** en direct depuis l'accueil, la classe s'ouvre en ~50 s et se remplit ensuite scène après scène (terminée en ~1 min 45 s pour 9 scènes). En lot/API, compter 2 à 4 minutes par cours (2 générations simultanées maximum : la 3e demande attend poliment que l'une des deux se termine). Le repli Gemini 4 Neon peut prendre quelques secondes de plus. Continuer sur un cours déjà prêt, puis revenir à l'accueil : la génération survit à la fermeture de l'onglet.
 - **Image manquante :** non bloquant, le cours se termine avec un avertissement. Relancer la génération d'image plus tard depuis l'éditeur si besoin.
 - **Pas de son :** cliquer une fois sur la page (politique d'autoplay de Chrome), vérifier le volume et que la sortie audio n'est pas sur un autre écran.
 - **Code d'accès redemandé :** `SAMAE2026` (respecter les majuscules).
