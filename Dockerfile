@@ -102,7 +102,7 @@ RUN if [ -n "$ALPINE_MIRROR" ]; then \
       cp /etc/apk/repositories /tmp/apk.repositories; \
       sed -i "s|dl-cdn.alpinelinux.org|$ALPINE_MIRROR|g" /etc/apk/repositories; \
     fi && \
-    apk add --no-cache libc6-compat cairo pango jpeg giflib librsvg && \
+    apk add --no-cache libc6-compat cairo pango jpeg giflib librsvg su-exec && \
     if [ -n "$ALPINE_MIRROR" ]; then \
       mv /tmp/apk.repositories /etc/apk/repositories; \
     fi
@@ -125,7 +125,12 @@ COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 # inherit the runtime user's ownership.
 RUN mkdir -p /app/data && chown -R nextjs:nodejs /app/data
 
-USER nextjs
+# Samae AI: start as root, fix the mounted volume ownership in /app/data, then
+# drop privileges to nextjs (see docker-entrypoint.sh).
+COPY --chown=root:root docker-entrypoint.sh /app/docker-entrypoint.sh
+RUN chmod +x /app/docker-entrypoint.sh
+
+ENTRYPOINT ["/app/docker-entrypoint.sh"]
 
 EXPOSE 3000
 
