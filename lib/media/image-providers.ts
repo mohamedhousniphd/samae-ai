@@ -197,6 +197,8 @@ export const IMAGE_PROVIDERS: Record<ImageProviderId, ImageProviderConfig> = {
     requiresApiKey: true,
     defaultBaseUrl: 'https://generativelanguage.googleapis.com',
     models: [
+      { id: 'gemini-nano-banana-3', name: 'Nano Banana 3' },
+      { id: 'gemini-3.1-flash-image', name: 'Nano Banana 2 (Gemini 3.1 Flash Image)' },
       { id: 'gemini-nano-banana-2.1', name: 'Nano Banana 2.1' },
       { id: 'gemini-3-pro-image', name: 'Gemini 3 Pro Image (Nano Banana Pro)' },
       {

@@ -56,9 +56,15 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'OpenMAIC',
+  title: 'Samae AI — La classe interactive par IA',
   description:
-    'The open-source AI interactive classroom. Upload a PDF to instantly generate an immersive, multi-agent learning experience.',
+    "Samae AI, la plateforme pédagogique du Groupe Scolaire Samae : générez des cours interactifs, des quiz et des classes multi-agents adaptés au programme marocain.",
+  applicationName: 'Samae AI',
+  icons: {
+    icon: '/samae/samae-favicon.png',
+    apple: '/samae/samae-favicon-256.png',
+  },
+  themeColor: '#00529C',
 };
 
 export default async function RootLayout({

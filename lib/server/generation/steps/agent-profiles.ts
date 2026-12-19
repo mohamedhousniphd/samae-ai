@@ -16,6 +16,7 @@ import {
 } from '@/lib/audio/constants';
 
 import { StepRefusal, type StepContext, type StepLanguageModel } from './context';
+import { withMoroccanContext } from '@/lib/server/generation/moroccan-context';
 
 export interface AgentProfilesInput {
   stageInfo: { name: string; description?: string };
@@ -226,7 +227,7 @@ ${genderMatchRules}  - Try to use different voices for each agent`
       : `,\n      "voice": "string (voice id from available list, e.g. '${advertisedVoiceToken(availableVoices![0])}')"`
     : '';
 
-  const userPrompt = `Generate agent profiles for the following course:
+  const userPrompt = withMoroccanContext(`Generate agent profiles for the following course:
 
 Course name: ${stageInfo.name}
 ${stageInfo.description ? `Course description: ${stageInfo.description}` : ''}
@@ -264,7 +265,7 @@ Return a JSON object with this exact structure:
       "priority": number (10 for teacher, 7 for assistant, 4-6 for student)${voiceJsonField}
     }
   ]
-}`;
+}`);
 
   log.info(`Generating agent profiles for "${stageInfo.name}" [model=${modelString}]`);
 

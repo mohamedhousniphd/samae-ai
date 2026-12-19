@@ -846,11 +846,11 @@ export function ClassicHomePage({ maxDocumentBytes }: { maxDocumentBytes: number
       {/* ═══ Background Decor ═══ */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div
-          className="absolute top-0 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-pulse"
+          className="absolute top-0 left-1/4 w-96 h-96 bg-[#00529C]/10 rounded-full blur-3xl animate-pulse"
           style={{ animationDuration: '4s' }}
         />
         <div
-          className="absolute bottom-0 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl animate-pulse"
+          className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#D5ECF5]/40 rounded-full blur-3xl animate-pulse"
           style={{ animationDuration: '6s' }}
         />
       </div>
@@ -865,10 +865,10 @@ export function ClassicHomePage({ maxDocumentBytes }: { maxDocumentBytes: number
         {/* ── Logo ── */}
         <div className="home-brand relative">
           <img
-            src="/logo-horizontal.png"
-            alt="OpenMAIC"
+            src="/samae/samae-ai-logo.png"
+            alt="Samae AI"
             className={cn(
-              'h-12 md:h-16 mb-2 -ml-2 md:-ml-3',
+              'h-14 md:h-20 mb-2 rounded-2xl bg-white px-4 py-2 shadow-sm ring-1 ring-black/5',
               heroEnter('fade-in zoom-in-90 duration-500 delay-100'),
             )}
           />
@@ -892,7 +892,7 @@ export function ClassicHomePage({ maxDocumentBytes }: { maxDocumentBytes: number
             heroEnter('fade-in zoom-in-97 duration-300 delay-350'),
           )}
         >
-          <div className="home-composer w-full rounded-2xl border border-border/60 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-xl shadow-black/[0.03] dark:shadow-black/20 transition-shadow focus-within:shadow-2xl focus-within:shadow-violet-500/[0.06]">
+          <div className="home-composer w-full rounded-2xl border border-border/60 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-xl shadow-black/[0.03] dark:shadow-black/20 transition-shadow focus-within:shadow-2xl focus-within:shadow-[#00529C]/[0.08]">
             {/* ── Greeting + Profile + Agents ── */}
             {!mobile && (
               <div className="home-profile relative z-20 flex items-start justify-between">
@@ -1617,8 +1617,8 @@ export function ClassicHomePage({ maxDocumentBytes }: { maxDocumentBytes: number
       )}
 
       {/* Footer — flows with content, at the very end */}
-      <div className="home-footer mt-auto pt-12 pb-4 text-center text-xs text-muted-foreground/40">
-        OpenMAIC Open Source Project
+      <div className="home-footer mt-auto pt-12 pb-4 text-center text-xs text-muted-foreground/50">
+        Samae AI · Groupe Scolaire Samae — propulsé par OpenMAIC (open source, licence MIT)
       </div>
     </div>
   );

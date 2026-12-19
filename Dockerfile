@@ -111,6 +111,8 @@ RUN addgroup --system --gid 1001 nodejs && \
     adduser --system --uid 1001 nextjs
 
 COPY --from=builder /app/public ./public
+# Samae AI: ship the operator model configuration (openmaic.yml) in the image.
+COPY --from=builder /app/openmaic.yml ./openmaic.yml
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 

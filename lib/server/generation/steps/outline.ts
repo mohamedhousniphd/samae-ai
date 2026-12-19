@@ -49,6 +49,7 @@ import { isNonRetryableHostFailure } from '@/lib/server/generation-run-hooks/run
 import { providerActionRequired } from '@/lib/server/llm-error-response';
 import { sortDocumentImagesForVision } from '@/lib/document/bundle';
 import { resolveVocationalActive } from '@/lib/config/feature-flags';
+import { withMoroccanContext } from '@/lib/server/generation/moroccan-context';
 
 import {
   StepAbortedError,
@@ -566,6 +567,10 @@ async function prepareOutline(
     throw new StepRefusal<OutlineRefusal>('prompt-unavailable', 'Prompt template not found');
   }
 
+  // Samae AI: always steer generation toward Moroccan names, places, currency
+  // and curriculum, whatever the course language.
+  prompts = { system: prompts.system, user: withMoroccanContext(prompts.user) };
+
   ctx.log.info(
     `Generating outlines: "${requirements.requirement.substring(0, 50)}" [model=${modelString}]`,
   );
@@ -861,7 +866,7 @@ async function streamOutlines(
   return {
     // Replace sequential gen_img_N/gen_vid_N with globally unique IDs
     outlines: uniquifyMediaElementIds(parsedOutlines),
-    languageDirective: languageDirective || DEFAULT_LANGUAGE_DIRECTIVE,
+    languageDirective: withMoroccanContext(languageDirective || DEFAULT_LANGUAGE_DIRECTIVE),
     courseTitle: courseTitle || undefined,
     taskEngineMode,
   };
