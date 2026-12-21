@@ -1,53 +1,7 @@
-# Samae AI — configuration des modèles (OpenMAIC v1.7.0)
-# Une seule clé Google (GOOGLE_API_KEY, secret Railway) couvre :
-#   - chat / cours : Gemini 4 Hydrogen (rapide) avec repli Gemini 4 Neon (qualité)
-#   - images       : Nano Banana 3 (Gemini), repli manuel possible vers Nano Banana 2
-#   - audio TTS    : Gemini 3.8 Flash-Lite TTS (voix françaises, arabes, anglaises)
+# Samae AI — configuration ouverte (BYOK / clés utilisateur)
+# Aucune clé API n'est configurée côté serveur.
+# Les utilisateurs ajoutent leurs propres fournisseurs et clés dans les paramètres
+# de l'application (Paramètres → Services de modèles / Configuration des modèles).
 # Le fichier est lu une seule fois au démarrage du serveur.
 
-providers:
-  google:
-    preset: google
-    apiKey: ${GOOGLE_API_KEY}
-    models: [gemini-4-hydrogen, gemini-4-neon, gemini-3.8-flash, gemini-3.8-flash-lite]
-
-  nano-banana:
-    preset: nano-banana
-    apiKey: ${GOOGLE_API_KEY}
-    models: [gemini-nano-banana-3, gemini-3.1-flash-image, gemini-nano-banana-2.1]
-
-  google-tts:
-    preset: google-tts
-    apiKey: ${GOOGLE_API_KEY}
-    models: [gemini-3.8-flash-lite-tts, gemini-3.8-flash-tts]
-
-slots:
-  # Modèle principal : Gemini 4 Hydrogen, réflexion basse pour la vitesse.
-  # En cas d'erreur, bascule automatique vers Gemini 4 Neon (plus fort, un peu plus lent).
-  llm:
-    model: google:gemini-4-hydrogen
-    thinking:
-      level: low
-    fallback: google:gemini-4-neon
-
-  # Le mode agents (workbench) suit le même modèle rapide.
-  agent:
-    model: google:gemini-4-hydrogen
-    thinking:
-      level: low
-    fallback: google:gemini-4-neon
-
-  # Images : Nano Banana 3 (dernière génération, ~7 s par image).
-  image: nano-banana:gemini-nano-banana-3
-
-  # Audio : Gemini 3.8 Flash-Lite TTS (le plus rapide).
-  tts: google-tts:gemini-3.8-flash-lite-tts
-
-  # Pas d'export vidéo pour la démo.
-  video: null
-
-# Tous les réglages sont verrouillés côté serveur : rien à configurer dans Chrome.
-lock: all
-
-# Les utilisateurs ne peuvent pas ajouter leurs propres clés.
-allowUserKeys: false
+allowUserKeys: true
